@@ -26,7 +26,7 @@
 
     <properties>
         <java.version>25</java.version>
-        <springdoc-openapi.version>3.2.1</springdoc-openapi.version>
+        <springdoc-openapi.version>3.3.0</springdoc-openapi.version>
         <!-- Seguridad (Snyk): Spring Boot 4.0.10 y springdoc 3.2.1 corrigen las vulnerabilidades de Jackson y Spring -->
         <!-- SonarCloud: proyecto en sonarcloud.io (EV2 - IE3) -->
         <sonar.organization>diegogameryt-droid</sonar.organization>
